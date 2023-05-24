@@ -20,4 +20,3 @@ If adopted by the LRN laboratories in the future, it could be used to leverage n
 
 ## Acknowledgment
 
-![image](https://github.com/tuc289/GalaxyLRN_workshop/assets/62360632/0dc591ab-3fa0-49d6-a224-d01c3c8624cb)
