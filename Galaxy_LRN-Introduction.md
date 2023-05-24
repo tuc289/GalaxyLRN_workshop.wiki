@@ -1,5 +1,3 @@
-# GalaxyLRN
-
 Galaxy LRN (https://galaxy-lrn.org) is a Galaxy environment designed for use by the CDC
 Laboratory Response Network (LRN) to perform whole genome sequencing analyses for rapid
 detection of biothreats and novel infectious agents.
