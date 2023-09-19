@@ -8,8 +8,6 @@ If adopted by the LRN laboratories in the future, it could be used to leverage n
 
 ## Table of Contents
 
-Table of Contents
-
 [1. GALAXY LRN INTRODUCTION](https://github.com/tuc289/GalaxyLRN_workshop/wiki/01.-Galaxy-LRN-Introduction)
 
 [2. IMPORTING THE PIMA ONT WORKFLOW INPUTS PUBLISHED HISTORY](https://github.com/tuc289/GalaxyLRN_workshop/wiki/02.-Importing-the-PIMA-ONT-workflow-inputs-Published-History)	
