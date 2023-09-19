@@ -8,15 +8,38 @@ If adopted by the LRN laboratories in the future, it could be used to leverage n
 
 ## Table of Contents
 
-[1. GalaxyLRN Introduction](https://github.com/tuc289/GalaxyLRN_workshop/wiki/1.-Galaxy_LRN-Introduction)
+Table of Contents
 
-[2. PIMA ONT Single Read Workflow](https://github.com/tuc289/GalaxyLRN_workshop/wiki/2.-PIMA-ONT-Single-Read-Workflow)
+1. GALAXY LRN INTRODUCTION	
 
-[3. PIMA ONT LRNRisk Single Read Workflow](https://github.com/tuc289/GalaxyLRN_workshop/wiki/3.-PIMA-ONT-LRNRisk-Single-Read-Workflow)
+2. IMPORTING THE PIMA ONT WORKFLOW INPUTS PUBLISHED HISTORY	
 
-[4. PIMA Illumina Paired Read Workflow](https://github.com/tuc289/GalaxyLRN_workshop/wiki/4.-PIMA-Illumina-Paired-Read-Workflow)
+3. UPLOADING A SINGLE READ SAMPLE TO GALAXY LRN	
 
-[5. PIMA Illumina LRNRisk Paired Read Workflow](https://github.com/tuc289/GalaxyLRN_workshop/wiki/5.-PIMA-Illumina-LRNRisk-Paired-Read-Workflow)
+4. RUNNING THE PIMA ONT SINGLE READ WORKFLOW	
+
+5. IMPORTING THE PIMA ONT LRNRISK WORKFLOW INPUTS PUBLISHED HISTORY	
+
+6. RUNNING THE PIMA ONT LRNRISK SINGLE READ WORKFLOW	
+
+7. IMPORTING THE PIMA ILLUMINA WORKFLOW INPUTS PUBLISHED HISTORY	
+
+8. UPLOADING A PAIRED READ SAMPLE TO GALAXY LRN	
+
+9. RUNNING THE PIMA ILLUMINA PAIRED READ WORKFLOW	
+
+10. IMPORTING THE PIMA ILLUMINA LRNRISK WORKFLOW INPUTS PUBLISHED HISTORY	
+
+11. RUNNING THE PIMA ILLUMINA LRNRISK PAIRED READ WORKFLOW	
+
+12. POPULATING A NEW, EMPTY HISTORY WITH PIMA INPUTS	
+
+13. UPLOAD AND MERGE A SMALL NUMBER OF SAMPLE FILES	
+
+14. UPLOAD AND MERGE A LARGE COLLECTION OF SAMPLE FILES	
+
+
+
 
 ## Acknowledgment
 
